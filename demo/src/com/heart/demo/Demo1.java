@@ -10,5 +10,9 @@ public class Demo1 {
         System.out.println("hello git");
         System.out.println("hello git");
         System.out.println("hello git");
+        System.out.println("hello git");
+        System.out.println("hello git");
+        System.out.println("hello git");
+        System.out.println("修改，测试代码冲突");
     }
 }
